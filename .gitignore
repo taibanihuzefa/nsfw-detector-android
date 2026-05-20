@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+**/build/
+*.iml
+
+# Local configs — never commit these
+local.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iws
+*.ipr
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android generated
+/nsfwdetector/release/
